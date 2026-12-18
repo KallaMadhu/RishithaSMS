@@ -1,0 +1,2 @@
+# RishithaSMS
+Student Management System
